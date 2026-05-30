@@ -1,0 +1,33 @@
+{
+    "libros": [
+        {
+            "isbn": "978-1",
+            "titulo": "Clean Code",
+            "copias": 0,
+            "tipo": "Reserva"
+        },
+        {
+            "isbn": "978-2",
+            "titulo": "Python Avanzado",
+            "copias": 4,
+            "tipo": "Regular"
+        }
+    ],
+    "prestamos": {
+        "user123": [
+            {
+                "isbn": "978-2",
+                "fecha": "2026-05-01",
+                "devuelto": true
+            }
+        ],
+        "user456": [
+            {
+                "isbn": "978-1",
+                "fecha": "2026-05-20",
+                "devuelto": false
+            }
+        ]
+    },
+    "multas": 35.0
+}

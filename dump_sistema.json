@@ -1,0 +1,41 @@
+{
+    "estudiantes": [
+        {
+            "id": "1725567890",
+            "nombre": "Juan Perez",
+            "tipo": "Regular",
+            "correo": "juan.perez@yavirac.edu.ec",
+            "pagado": true,
+            "calificaciones": {
+                "Matem\u00e1ticas": [
+                    8.5,
+                    7.0
+                ],
+                "Programaci\u00f3n": [
+                    9.0,
+                    9.5,
+                    10.0
+                ]
+            }
+        },
+        {
+            "id": "1725567891",
+            "nombre": "Maria Inga",
+            "tipo": "Beca Parcial",
+            "correo": "maria.inga@yavirac.edu.ec",
+            "pagado": true,
+            "calificaciones": {
+                "Matem\u00e1ticas": [
+                    6.0,
+                    5.5,
+                    2.0
+                ],
+                "Programaci\u00f3n": [
+                    4.0,
+                    5.0
+                ]
+            }
+        }
+    ],
+    "ingresos": 300.0
+}
